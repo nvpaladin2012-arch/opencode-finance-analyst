@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:14:05+05:00",
-  "generated_at_display": "28.11.2026, 13:14 Тюмень (UTC+5)",
+  "generated_at": "2026-11-29T13:14:42+05:00",
+  "generated_at_display": "29.11.2026, 13:14 Тюмень (UTC+5)",
   "schedule": "Каждый день в 12:00 по Тюмени (07:00 UTC)",
   "usd": {
     "cbr": {
@@ -23,21 +23,21 @@
   },
   "crypto": {
     "btc": {
-      "usd": 59722,
-      "rub": 4904891,
-      "change_24h": -3.34
+      "usd": 59280,
+      "rub": 4875470,
+      "change_24h": -0.64
     },
     "eth": {
-      "usd": 1656,
-      "rub": 136045,
-      "change_24h": -4.48
+      "usd": 1646,
+      "rub": 135340,
+      "change_24h": -0.53
     },
     "source": "CoinGecko"
   },
   "notes": [],
   "ok": true,
   "alerts": [
-    "BTC = $59722 (порог < 60 000 USD)"
+    "BTC = $59280 (порог < 60 000 USD)"
   ],
-  "alert_email_sent": true
+  "alert_email_sent": null
 }
