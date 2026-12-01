@@ -1,22 +1,22 @@
 {
   "usd_below": {
     "active": false,
-    "last_value": "USD/RUB = 82,78 ₽ (порог ≤ 76,77 ₽)",
-    "checked_at": "2026-11-30T13:42:30+05:00"
+    "last_value": "USD/RUB = 83,20 ₽ (порог ≤ 76,77 ₽)",
+    "checked_at": "2026-12-01T14:34:38+05:00"
   },
   "btc_below": {
-    "active": true,
-    "last_value": "BTC = $59492 (порог < 60 000 USD)",
-    "checked_at": "2026-11-30T13:42:30+05:00"
+    "active": false,
+    "last_value": "BTC = $60993 (порог < 60 000 USD)",
+    "checked_at": "2026-12-01T14:34:38+05:00"
   },
   "eth_below": {
     "active": false,
-    "last_value": "ETH = $1658 (порог < 1 600 USD)",
-    "checked_at": "2026-11-30T13:42:30+05:00"
+    "last_value": "ETH = $1706 (порог < 1 600 USD)",
+    "checked_at": "2026-12-01T14:34:38+05:00"
   },
   "imoex_below": {
     "active": false,
-    "last_value": "IMOEX = 2348,83 п. (порог < 2 000 п.)",
-    "checked_at": "2026-11-30T13:42:30+05:00"
+    "last_value": "IMOEX = 2324,85 п. (порог < 2 000 п.)",
+    "checked_at": "2026-12-01T14:34:38+05:00"
   }
 }
