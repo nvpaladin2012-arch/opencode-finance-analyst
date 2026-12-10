@@ -1,44 +1,39 @@
 {
-  "generated_at": "2026-12-09T14:03:50+05:00",
-  "generated_at_display": "09.12.2026, 14:03 Тюмень (UTC+5)",
+  "generated_at": "2026-12-10T14:08:59+05:00",
+  "generated_at_display": "10.12.2026, 14:08 Тюмень (UTC+5)",
   "schedule": "Каждый день в 12:00 по Тюмени (07:00 UTC)",
   "usd": {
     "cbr": {
-      "value": 83.8,
-      "date": "09.12.2026"
+      "value": 82.8,
+      "date": "10.12.2026"
     },
     "market": {
-      "value": 83.17,
-      "change_24h": -0.09,
-      "updatetime": "11:48:53"
+      "error": "<urlopen error timed out>"
     }
   },
   "imoex": {
-    "value": 2215.08,
-    "change_pct": -1.19,
-    "change_points": -26.6,
-    "status": "Торги идут",
-    "trade_date": "2026-12-09",
-    "updatetime": "12:03:53"
+    "error": "<urlopen error timed out>"
   },
   "crypto": {
     "btc": {
-      "usd": 48376,
-      "rub": 4005497,
-      "change_24h": 1.13
+      "usd": 47539,
+      "rub": 3922975,
+      "change_24h": -1.81
     },
     "eth": {
-      "usd": 1441,
-      "rub": 119274,
-      "change_24h": -0.54
+      "usd": 1454,
+      "rub": 120017,
+      "change_24h": 0.87
     },
     "source": "CoinGecko"
   },
-  "notes": [],
-  "ok": true,
+  "notes": [
+    "Не удалось получить: рыночный курс USD/RUB, IMOEX. В сводке указано «н/д»."
+  ],
+  "ok": false,
   "alerts": [
-    "BTC = $48376 (порог < 60 000 USD)",
-    "ETH = $1441 (порог < 1 600 USD)"
+    "BTC = $47539 (порог < 60 000 USD)",
+    "ETH = $1454 (порог < 1 600 USD)"
   ],
   "alert_email_sent": null
 }
