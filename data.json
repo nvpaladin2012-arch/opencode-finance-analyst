@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-16T07:52:28+05:00",
-  "generated_at_display": "16.12.2026, 07:52 Тюмень (UTC+5)",
+  "generated_at": "2026-12-16T22:51:35+05:00",
+  "generated_at_display": "16.12.2026, 22:51 Тюмень (UTC+5)",
   "schedule": "Каждый день в 12:00 по Тюмени (07:00 UTC)",
   "usd": {
     "cbr": {
-      "value": 83.36,
-      "date": "16.12.2026"
+      "value": 83.72,
+      "date": "17.12.2026"
     },
     "market": {
-      "value": 83.88,
-      "change_24h": 0.0,
-      "updatetime": "23:54:59"
+      "value": 84.29,
+      "change_24h": 0.04,
+      "updatetime": "20:36:38"
     }
   },
   "imoex": {
-    "value": 2220.17,
-    "change_pct": -0.93,
-    "change_points": -20.94,
-    "status": "Закрыты",
-    "trade_date": "2026-12-15",
-    "updatetime": "23:50:03"
+    "value": 2229.92,
+    "change_pct": 0.65,
+    "change_points": 14.3,
+    "status": "Торги идут",
+    "trade_date": "2026-12-16",
+    "updatetime": "20:51:40"
   },
   "crypto": {
     "btc": {
-      "usd": 44842,
-      "rub": 3721739,
-      "change_24h": -1.25
+      "usd": 42955,
+      "rub": 3599595,
+      "change_24h": -4.68
     },
     "eth": {
-      "usd": 1398,
-      "rub": 116030,
-      "change_24h": 0.82
+      "usd": 1318,
+      "rub": 110487,
+      "change_24h": -5.37
     },
     "source": "CoinGecko"
   },
   "notes": [],
   "ok": true,
   "alerts": [
-    "BTC = $44842 (порог < 60 000 USD)",
-    "ETH = $1398 (порог < 1 600 USD)"
+    "BTC = $42955 (порог < 60 000 USD)",
+    "ETH = $1318 (порог < 1 600 USD)"
   ],
   "alert_email_sent": null
 }
