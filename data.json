@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:01:40+05:00",
-  "generated_at_display": "19.12.2026, 18:01 Тюмень (UTC+5)",
+  "generated_at": "2026-12-20T18:08:19+05:00",
+  "generated_at_display": "20.12.2026, 18:08 Тюмень (UTC+5)",
   "schedule": "Каждый день в 12:00 по Тюмени (07:00 UTC)",
   "usd": {
     "cbr": {
@@ -14,31 +14,31 @@
     }
   },
   "imoex": {
-    "value": 2174.45,
-    "change_pct": -0.09,
-    "change_points": -1.91,
+    "value": 2178.13,
+    "change_pct": 0.08,
+    "change_points": 1.77,
     "status": "Закрыты",
-    "trade_date": "2026-12-19",
-    "updatetime": "16:02:02"
+    "trade_date": "2026-12-20",
+    "updatetime": "16:08:23"
   },
   "crypto": {
     "btc": {
-      "usd": 47174,
-      "rub": 3926287,
-      "change_24h": 6.56
+      "usd": 46549,
+      "rub": 3887254,
+      "change_24h": -1.49
     },
     "eth": {
-      "usd": 1562,
-      "rub": 129981,
-      "change_24h": 9.16
+      "usd": 1556,
+      "rub": 129969,
+      "change_24h": -0.41
     },
     "source": "CoinGecko"
   },
   "notes": [],
   "ok": true,
   "alerts": [
-    "BTC = $47174 (порог < 60 000 USD)",
-    "ETH = $1562 (порог < 1 600 USD)"
+    "BTC = $46549 (порог < 60 000 USD)",
+    "ETH = $1556 (порог < 1 600 USD)"
   ],
   "alert_email_sent": null
 }
