@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:41:42+05:00",
-  "generated_at_display": "01.01.2027, 20:41 Тюмень (UTC+5)",
+  "generated_at": "2027-01-02T19:20:31+05:00",
+  "generated_at_display": "02.01.2027, 19:20 Тюмень (UTC+5)",
   "schedule": "Каждый день в 12:00 по Тюмени (07:00 UTC)",
   "usd": {
     "cbr": {
@@ -23,21 +23,22 @@
   },
   "crypto": {
     "btc": {
-      "usd": 48920,
-      "rub": 4104376,
-      "change_24h": -2.36
+      "usd": 46667,
+      "rub": 3911640,
+      "change_24h": -5.39
     },
     "eth": {
-      "usd": 1613,
-      "rub": 135339,
-      "change_24h": -0.37
+      "usd": 1509,
+      "rub": 126526,
+      "change_24h": -6.59
     },
     "source": "CoinGecko"
   },
   "notes": [],
   "ok": true,
   "alerts": [
-    "BTC = $48920 (порог < 60 000 USD)"
+    "BTC = $46667 (порог < 60 000 USD)",
+    "ETH = $1509 (порог < 1 600 USD)"
   ],
-  "alert_email_sent": null
+  "alert_email_sent": false
 }
